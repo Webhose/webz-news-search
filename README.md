@@ -51,14 +51,16 @@ The n8n community node [`n8n-nodes-webz-news-search`](https://github.com/Webhose
 
 ## Official MCP Registry
 
-The bundle in [`mcp-registry/`](mcp-registry) publishes the hosted servers to
+The hosted servers are listed on
 [registry.modelcontextprotocol.io](https://registry.modelcontextprotocol.io) as
 `io.webz/news-search`, `io.webz/news`, `io.webz/blogs`, `io.webz/forums`,
-`io.webz/seg-news`, `io.webz/seg-blogs`, and `io.webz/seg-forums`.
+`io.webz/seg-news`, `io.webz/seg-blogs`, `io.webz/seg-forums`, and
+`io.webz/news-answers`.
 Aggregators such as PulseMCP and Glama ingest the official registry, so these
 listings propagate downstream automatically.
-Publishing requires a one-time DNS TXT record on `webz.io` — see
-[`mcp-registry/PUBLISHING.md`](mcp-registry/PUBLISHING.md).
+The registry records and the publish steps are in
+[`mcp-registry/`](https://github.com/Webhose/webz-mcp-plugin/tree/master/mcp-registry)
+of `Webhose/webz-mcp-plugin`.
 
 ## Groq
 
