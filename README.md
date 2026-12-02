@@ -17,6 +17,7 @@ The MCP server is the source of truth. These packages are thin clients. New filt
 | `gpt-researcher-webz` | PyPI | `packages/gpt-researcher` |
 | `webz-haystack` | PyPI | `packages/haystack` |
 | `movieclaw-webz` | PyPI | `packages/movieclaw` |
+| `pydantic-ai-webz` | PyPI | `packages/pydantic-ai` |
 | `@webz.io/ai-sdk` | npm | `packages/ai-sdk` |
 | `@webz.io/mastra` | npm | `packages/mastra` |
 | `n8n-nodes-webz-news-search` | npm | [github.com/Webhose/n8n-nodes-webz-news-search](https://github.com/Webhose/n8n-nodes-webz-news-search) |
@@ -42,6 +43,10 @@ Webz.io product access and credits are required. [Privacy Policy](https://webz.i
 ## MovieClaw
 
 MovieClaw's built-in web search stays a general web index. [`movieclaw-webz`](packages/movieclaw) is a separate package: a news search command and an agent skill the user copies into `data/agent-skills/`. It calls `POST https://api.webz.io/api/news/context`. MovieClaw does not connect to remote MCP servers. An outside agent can still add `https://news-search-mcp.webz.io/mcp` (tool `news_search_by_webz`) on its own.
+
+## Pydantic AI
+
+Pydantic AI does not add vendor search tools to `pydantic_ai.common_tools`. [`pydantic-ai-webz`](packages/pydantic-ai) is a separate package. `WebzNewsSearch` connects to `https://mcp.webz.io/news-search/mcp`. The tool name is `news_search_by_webz`, and its filters come from the server when the session opens. The user sets `WEBZ_API_TOKEN`.
 
 ## Direct API client
 
