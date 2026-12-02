@@ -204,14 +204,6 @@ It skipped the tool. Mention `news_search_by_webz` in the prompt, set `require_a
 **Tool reported as unavailable**  
 Drop `allowed_tools` from the tool definition. The server exposes one tool, so the restriction is optional.
 
-<!-- HIDDEN until the groq-api-cookbook PR merges - there is no console.groq.com/docs/webz page yet.
-## Groq integrations catalog (future)
-
-Groq lists partner MCP servers on its [integrations page](https://console.groq.com/docs/integrations) next to Tavily, Exa, and Firecrawl, each backed by a tutorial in [groq/groq-api-cookbook](https://github.com/groq/groq-api-cookbook). Webz.io will submit an `mcp-webz` tutorial and request a catalog listing.
-
-Contribution bundle: `packages/groq/cookbook/` in the [repo](https://github.com/Webhose/webz-news-search).
--->
-
 ## Related links
 
 - [News Search MCP Server](https://docs.webz.io/docs/webz/news-search-api-mcp)

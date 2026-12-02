@@ -170,5 +170,4 @@ You can also pass `api_token=` and `mcp_url=` to `build_webz_mcp_tool()`.
 - [News Search MCP documentation](https://docs.webz.io/docs/webz/news-search-api-mcp)
 - [Groq remote MCP docs](https://console.groq.com/docs/tool-use/remote-mcp)
 - [Groq Responses API](https://console.groq.com/docs/responses-api)
-- [Cookbook contribution bundle](cookbook/)
 - [GitHub](https://github.com/Webhose/webz-news-search)
