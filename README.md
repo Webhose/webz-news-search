@@ -66,7 +66,7 @@ of `Webhose/webz-mcp-plugin`.
 
 No package. Groq's [Responses API](https://console.groq.com/docs/tool-use/remote-mcp) speaks remote MCP itself, so you pass the hosted server in `tools` and Groq runs `tools/list` and `tools/call` server side.
 
-Reference implementation, runnable examples, and the [groq-api-cookbook](https://github.com/groq/groq-api-cookbook) contribution bundle are in [`packages/groq`](packages/groq).
+Reference implementation and runnable examples are in [`packages/groq`](packages/groq).
 
 ## n8n
 
