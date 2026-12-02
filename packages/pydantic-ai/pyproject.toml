@@ -1,0 +1,50 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "pydantic-ai-webz"
+version = "0.1.0"
+description = "Pydantic AI capability for Webz.io News Search"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+    { name = "Webz.io", email = "support@webz.io" },
+]
+keywords = ["pydantic-ai", "webz", "news", "search", "mcp", "capability"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "pydantic-ai-slim[mcp]>=2,<3",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-asyncio>=0.24",
+]
+
+[project.urls]
+Homepage = "https://webz.io"
+Documentation = "https://docs.webz.io/docs/webz/news-search-api"
+Repository = "https://github.com/Webhose/webz-news-search"
+Issues = "https://github.com/Webhose/webz-news-search/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["pydantic_ai_webz"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
+pythonpath = ["."]
